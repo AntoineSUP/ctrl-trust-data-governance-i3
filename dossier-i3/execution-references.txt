@@ -1,0 +1,60 @@
+== C01
+  "execution": "ok",
+  "valeur": 792800,
+== C02
+  "execution": "ok",
+  "valeur": 590320,
+== C03
+  "execution": "ok",
+  "valeur": 936350,
+== C04
+  "execution": "ok",
+  "valeur": 2826250,
+== C05
+  "execution": "ok",
+  "valeur": 38480,
+== C06
+  "execution": "ok",
+  "valeur": 0,
+== C07
+  "execution": "ok",
+  "valeur": 13970,
+== C08
+  "execution": "ok",
+  "valeur": 605580,
+== C09
+  "execution": "ok",
+  "valeur": 487980,
+== C10
+  "execution": "ok",
+  "valeur": 558980,
+== C11
+  "execution": "ok",
+  "valeur": 446690,
+== C12
+  "execution": "ok",
+  "valeur": 1666490,
+== C13
+  "execution": "ok",
+  "valeur": 107740,
+== C14
+  "execution": "ok",
+  "valeur": 0,
+== C15
+  "execution": "ok",
+  "valeur": 168680,
+== C16
+  "execution": "ok",
+  "valeur": 376740,
+== C17
+  "execution": "ok",
+  "valeur": 258180,
+== C18
+  "execution": "ok",
+  "valeur": 62480,
+== C19
+  "execution": "ok",
+  "valeur": 1990,
+== C20
+  "execution": "ok",
+  "valeur": 1106090,

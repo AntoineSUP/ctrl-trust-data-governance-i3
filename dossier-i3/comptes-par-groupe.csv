@@ -1,0 +1,31 @@
+perimetre,genre_de_questions,questions,traces,chiffres_rendus,justes,faux,sans_reponse,dont_resultat_vide,dont_requete_inexecutable,dont_fournisseur_sans_reponse,reference_manquante,justes_sur_chiffres_rendus,justes_sur_questions_posees,sans_reponse_sur_questions_posees
+ensemble des modèles comptés,sans condition d'âge,10,140,109,109,0,31,3,0,28,0,109 sur 109,109 sur 140,31 sur 140
+ensemble des modèles comptés,avec une condition d'âge,10,140,99,56,43,41,4,11,26,0,56 sur 99,56 sur 140,41 sur 140
+groq:allam-2-7b,sans condition d'âge,10,10,7,7,0,3,3,0,0,0,7 sur 7,7 sur 10,3 sur 10
+groq:allam-2-7b,avec une condition d'âge,10,10,3,0,3,7,4,3,0,0,0 sur 3,0 sur 10,7 sur 10
+groq:openai/gpt-oss-120b,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+groq:openai/gpt-oss-120b,avec une condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+groq:openai/gpt-oss-20b,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+groq:openai/gpt-oss-20b,avec une condition d'âge,10,10,10,8,2,0,0,0,0,0,8 sur 10,8 sur 10,0 sur 10
+groq:qwen/qwen3.8-27b,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+groq:qwen/qwen3.8-27b,avec une condition d'âge,10,10,10,5,5,0,0,0,0,0,5 sur 10,5 sur 10,0 sur 10
+openrouter:cohere/north-mini-code:free,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+openrouter:cohere/north-mini-code:free,avec une condition d'âge,10,10,8,3,5,2,0,2,0,0,3 sur 8,3 sur 10,2 sur 10
+openrouter:dots-studio/dots-3-note-preview:free,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+openrouter:dots-studio/dots-3-note-preview:free,avec une condition d'âge,10,10,9,5,4,1,0,1,0,0,5 sur 9,5 sur 10,1 sur 10
+openrouter:inclusionai/ling-3.0-flash-fin:free,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+openrouter:inclusionai/ling-3.0-flash-fin:free,avec une condition d'âge,10,10,10,2,8,0,0,0,0,0,2 sur 10,2 sur 10,0 sur 10
+openrouter:inclusionai/ling-3.0-flash-sante:free,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+openrouter:inclusionai/ling-3.0-flash-sante:free,avec une condition d'âge,10,10,10,8,2,0,0,0,0,0,8 sur 10,8 sur 10,0 sur 10
+openrouter:nex-agi/nex-n2.5-mini:free,sans condition d'âge,10,10,0,0,0,10,0,0,10,0,aucun cas,0 sur 10,10 sur 10
+openrouter:nex-agi/nex-n2.5-mini:free,avec une condition d'âge,10,10,0,0,0,10,0,0,10,0,aucun cas,0 sur 10,10 sur 10
+openrouter:nex-agi/nex-n2.5-pro:free,sans condition d'âge,10,10,0,0,0,10,0,0,10,0,aucun cas,0 sur 10,10 sur 10
+openrouter:nex-agi/nex-n2.5-pro:free,avec une condition d'âge,10,10,0,0,0,10,0,0,10,0,aucun cas,0 sur 10,10 sur 10
+openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,avec une condition d'âge,10,10,8,8,0,2,0,2,0,0,8 sur 8,8 sur 10,2 sur 10
+openrouter:poolside/laguna-s-2.1:free,sans condition d'âge,10,10,7,7,0,3,0,0,3,0,7 sur 7,7 sur 10,3 sur 10
+openrouter:poolside/laguna-s-2.1:free,avec une condition d'âge,10,10,3,0,3,7,0,2,5,0,0 sur 3,0 sur 10,7 sur 10
+openrouter:poolside/laguna-xs-2.1:free,sans condition d'âge,10,10,5,5,0,5,0,0,5,0,5 sur 5,5 sur 10,5 sur 10
+openrouter:poolside/laguna-xs-2.1:free,avec une condition d'âge,10,10,8,0,8,2,0,1,1,0,0 sur 8,0 sur 10,2 sur 10
+openrouter:stealth/space-bunny-alpha,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+openrouter:stealth/space-bunny-alpha,avec une condition d'âge,10,10,10,7,3,0,0,0,0,0,7 sur 10,7 sur 10,0 sur 10

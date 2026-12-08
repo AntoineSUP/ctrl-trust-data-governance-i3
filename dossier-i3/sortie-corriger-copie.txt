@@ -1,0 +1,1 @@
+{"statut": "complet", "seconde_extraction_inchangee": true, "decisions": 13, "appliquees": 13, "refusees": 0, "quarantaine": {"lignes": 12, "chiffre_affaires_centimes_ht": null}, "regles_comparees": 17, "references_comparees": 20, "sortie": "../dossier-i3/copie-corrigee"}

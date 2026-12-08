@@ -25,7 +25,7 @@ Copier ces formulaires dans votre dossier de travail avant de les remplir. Ne re
 | `calcul-cout.csv` | Coût équivalent de chaque essai, avec prix daté et champs manquants | Décision | J2 |
 | `contributions.csv` | Registre de contribution individuelle : membre, rôle, élément, emplacement, contrôle | Annexe de preuve | J1, J2, J3 |
 | `journal-decisions.csv` | Faits, hypothèses, limites, décisions et recommandations, datés et sourcés | Annexe de preuve | J1, J2, J3 |
-| `declaration-ia.md` | Déclaration de tout usage d'IA générative, ou de l'absence d'usage | Annexe de preuve | J3 |
+| `declaration-ia.csv` | Déclaration de tout usage d'IA générative, ou de l'absence d'usage | Annexe de preuve | J3 |
 
 Les jalons sont ceux du sujet de projet : J1 à la fin de l'encadrement 1, J2 à la fin de l'encadrement 2, J3 à la soutenance.
 

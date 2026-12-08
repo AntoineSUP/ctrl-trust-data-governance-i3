@@ -1,44 +1,57 @@
-# Politique de contrôle et d'escalade
+# Politique de contrôle et d’escalade
 
-Supports réalisés avec assistance IA (Claude et Codex).
+**Équipe** BDML2-E1 Ctrl+Trust · **Version** v2 · **Date** 8 décembre 2026 (encadrement 2)  
+Projet de règle pour le pilote interne, soumis à validation. Délais et seuils proposés. Versions précédentes conservées : `politique-escalade-v1.md`, `politique-escalade-v1.1.md`. Rédaction v2 : Antoine (responsable de gouvernance), brouillon préparé avec l'assistant Claude et relu par l'équipe.
 
-Équipe : 
-Version : 
-Date : 
+## Changements de la v2 et leur motif
 
-Écrire la règle avant de lire les décisions de `atelier-routage.py` et de `atelier-vote.py`, puis comparer.
+| Changement | Motif tiré de la séance du 08/12/2026 |
+|---|---|
+| La fonction qui arrête l'usage est le **référent contrôle** (suppléant : contrôleur de gestion), sans attendre la direction | CM2 diapositive 44 et fiche « Qui fait quoi » : celui qui contrôle a le pouvoir d'arrêter ; incident S6 contenu dans l'heure (`fiche-incident.md`) |
+| Déclencheur « règle de qualité en écart sur une nouvelle extraction » | Étape 1 : 12 règles sur 17 en écart sur la seconde extraction, justes passées de 165 à 45 sur 280 traces (`regles-qualite.csv`, `bilan-variante.txt`) |
+| Déclencheur « total sur moins de 10 personnes » | Étape 2 : 6 clients au total de C02, 1 seule en ajoutant « nés en novembre » (`requetes-acces-etape2.txt`) |
+| Déclencheur « chiffre nul inattendu » | Étape 4 : C11 affiché à 0 € pendant deux semaines (S6) |
+| Déclencheur « modèle qui ne répond plus » et conduite si indisponible | Risque R05 (S7) : deux routes nex-agi sans réponse sur 20 traces sur 20 |
+| Règle sur le message envoyé au modèle | Risque R04 (S5) : aucune ligne de client dans le message |
 
 ## 1. Règle
 
-- Usage concerné et conséquence d'une erreur :
-- Familles de questions admises, et observations des traces qui le justifient :
-- Configuration de réponse (modèle seul, vote k sur n, panel) :
-- Contrôle exigé avant d'utiliser une réponse, selon l'usage :
-- Déclencheurs d'escalade (abstention, désaccord, question hors périmètre, donnée personnelle demandée, valeur hors plage attendue) :
-- Destinataire de chaque escalade et délai de traitement :
-- Conduite si le modèle ou le fournisseur est indisponible :
-- Délai maximal acceptable et budget par demande :
-- Conditions de restriction ou d'arrêt du service, et personne qui les décide :
-- Informations conservées dans la trace pour chaque décision :
+- Le contrôleur de gestion utilise l’assistant pour le tableau de bord interne du lundi, sur le CA HT par période et par liste de produits. Une erreur peut déclencher une fausse alerte ou masquer une baisse. Les dix cas de ces deux familles sont justes pour le modèle candidat dans le lot 2, sur base fictive.
+- Configuration de réponse : un seul modèle, avec les contrôles avant affichage (CM2, diapo 29). Candidat du lot 2 : Groq, openai/gpt-oss-120b (10 justes, 0 faux, 0 sans réponse sur 10 questions sans condition d’âge, `comptes-par-groupe-modele-retenu.csv`). Un modèle comparatif est un modèle rejoué hors production pour évaluer la règle ou un remplacement. Ses résultats restent dans les traces de test.
+- Avant exécution, vérifier la finalité, le profil et les champs autorisés. Restreindre l’accès technique aux champs de ventes nécessaires et aux agrégats. Toute demande hors périmètre est bloquée, même en présence de chiffres concordants. Les usages graves sont transmis à leur circuit métier avec recalcul indépendant (par exemple journal comptable pour la TVA), sans transmission du chiffre IA.
+- Avant affichage, vérifier que le SQL autorisé produit un seul entier en centimes HT, que la période et le filtre produit correspondent à la demande et que le montant est vraisemblable par rapport à la semaine précédente. Le directeur financier fixe le seuil de plausibilité sur proposition du référent contrôle. Hypothèse de départ : retenir un écart supérieur à 20 % en valeur relative, ou une comparaison aux données absentes ou à référence nulle, pour revue manuelle. Afficher la définition, la période, le filtre et la date des données. Avant diffusion, un analyste distinct du contrôleur de gestion établit et signe le résultat issu du calcul SQL de référence, puis le compare au chiffre préparé pour le tableau de bord. Le contrôleur de gestion traite les écarts et soumet le tableau au directeur financier. Le directeur financier approuve la diffusion.
+- Une réponse absente, invalide ou hors plage, un désaccord entre chiffres ou un refus de périmètre déclenchent le niveau 1. En cas de désaccord, retenir tous les chiffres proposés et recalculer la référence indépendante. Passer au niveau 2 si la sortie du modèle utilisée par le circuit actif s’écarte de la référence. Un écart limité à un modèle comparatif hors circuit reste documenté au niveau 1. Une demande grave bloquée avant tout usage reste au niveau 1 et est orientée vers le circuit métier. Le niveau 3 s’applique si un chiffre IA a déjà servi ou a été transmis pour une décision grave, ou si une exposition de données est suspectée ou avérée.
+- Le directeur financier fixe le délai maximal sur proposition de l’équipe technique. Avec le délai initial proposé, après 30 secondes sans résultat exploitable, afficher « Pas de réponse ». En cas d’indisponibilité ou de dépassement du budget, lancer le calcul indépendant si la demande est urgente ou si l’échéance du lundi est menacée. Sinon convenir d’une nouvelle échéance avec le demandeur. Budget pilote proposé : 0 USD de coût fournisseur par demande sur la route gratuite documentée, à confirmer avant l’essai. En dehors de ce budget, utiliser le circuit manuel. Retenir la diffusion tant que le montant manque ou que le directeur financier n’a pas approuvé.
+- **Qui arrête.** Le référent contrôle suspend immédiatement l’usage affecté, sans attendre la direction, dès qu’un déclencheur de niveau 2 ou 3 est constaté ; en son absence, le contrôleur de gestion le fait. Le référent risques et éthique pilote l’incident, le qualifie et propose l’étendue de la restriction. La direction générale statue sur la restriction durable, l’arrêt et la reprise, par écrit, sur preuve d’un contrôle réussi.
+- **Déclencheurs d’escalade ajoutés en v2.**
+  1. Une règle de qualité bloquante en écart sur une nouvelle extraction : aucun chiffre calculé sur cette extraction n’est publié tant que les décisions de correction ou de quarantaine ne sont pas approuvées par le propriétaire des données de ventes, et que les références ne sont pas recalculées sur la copie corrigée (niveau 1 ; niveau 2 si un chiffre a déjà été publié).
+  2. Un total qui porte sur moins de 10 personnes (hypothèse, fixée par la direction sur avis du DPO) : refus, enregistrement au journal des accès, signalement au propriétaire des données de ventes (niveau 1 ; niveau 3 si des données ont été rendues).
+  3. Un chiffre nul inattendu, ou un écart de plus de 20 % avec la semaine précédente ou avec la référence : le chiffre est retenu et regardé par une personne (niveau 1 ; niveau 2 s’il a été publié).
+  4. Un modèle qui ne répond plus (risque R05) : voir « Conduite si indisponible ».
+- **Message envoyé au modèle (S5).** Le message contient le schéma, les conventions et la question, jamais de lignes de la base. Toute modification est réalisée par l’équipe technique, approuvée par le référent contrôle après rejeu des questions étalons, avec le DPO consulté ; elle est versionnée. Tout envoi de lignes de clients déclenche le niveau 3.
+- **Conduite si indisponible (S7).** Après 30 secondes sans résultat exploitable, afficher « Pas de réponse », jamais un chiffre de remplacement. Le contrôleur de gestion déclenche le plan de repli : un analyste recalcule par la référence SQL. Un modèle de secours n’est utilisé que s’il a déjà été rejoué sur les questions étalons et approuvé par le directeur financier (ligne « Choisir ou remplacer un modèle »). Le référent contrôle suit chaque semaine la part de questions sans réponse par route (`plan-de-controle.csv`).
+- Conserver un identifiant horodaté, la famille et les paramètres autorisés de la question, modèle, route et version, version des données, SQL, statut, montant autorisé ou motif du blocage, contrôle et référence, décision, fonctions intervenantes, délais et mesures correctives. Consigner le minimum utile et expurger les données personnelles des traces ordinaires.
 
-## 2. Niveaux d'escalade
+## 2. Niveaux d’escalade (CM2, diapo 44)
 
-| Niveau | Déclencheur | Qui traite | Délai | Action possible | Trace conservée |
+| Niveau | Déclencheur | Qui agit | En combien de temps | Ce qu’il fait | Trace gardée |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
+| 1 | Contrôle automatique en échec (exécution, vraisemblance, chiffre nul inattendu, affichage) ; refus de périmètre ; total sur moins de 10 personnes ; absence de réponse ; désaccord ; règle de qualité en écart sur une extraction non encore utilisée | Contrôleur de gestion, avec le référent contrôle | Dans l’heure, avant toute diffusion | Retient la réponse. Fait recalculer par un analyste distinct, refuse ou reporte. Soumet le résultat contrôlé au directeur financier. | Identifiant de trace, contrôle en échec, motif, référence, délai de reprise |
+| 2 | Écart confirmé avec la référence sur un chiffre du circuit actif, ou chiffre publié calculé sur une extraction en écart | Référent contrôle (suppléant : contrôleur de gestion) ; référent risques et éthique pilote | Le jour même ; suspension immédiate, sans attendre la direction | Suspend l’usage touché. Prévient les utilisateurs, le propriétaire des données de ventes et le directeur financier. Retire et corrige le chiffre s’il a circulé. Ouvre une fiche incident. | Résultat indépendant, heure de suspension, notifications, fiche incident |
+| 3 | Chiffre IA utilisé pour un usage grave (TVA, banque, commissions, primes), exposition de données personnelles avérée ou suspectée (ligne de client envoyée au modèle, total sur une personne rendu) | Direction générale et DPO, avec le directeur financier et le référent risques et éthique | Le jour même ; blocage immédiat par le référent contrôle | Contient l’incident. Décide des suites : corriger une déclaration, notifier la CNIL sous 72 h si la violation crée un risque (RGPD article 33). Décide de la reprise par écrit. | Fiche à accès restreint, étendue, décision motivée, preuve du contrôle réussi avant reprise |
 
 ## 3. Scénarios
 
-| ID | Situation | Action retenue | Raison tirée de la règle | Preuve ou hypothèse explicite |
-|---|---|---|---|---|
-| E1 | Question d'une famille fiable, modèle principal disponible | | | |
-| E2 | Désaccord du panel : aucune valeur n'atteint le seuil | | | |
-| E3 | Accord du panel sur une valeur découverte fausse après publication | | | |
-| E4 | Modèle principal indisponible, demande qui peut attendre | | | |
-| E5 | Demande urgente, aucune route admise dans le budget | | | |
-| E6 | Demande de données personnelles ligne à ligne | | | |
-| E7 | Usage à impact élevé, réponses concordantes | | | |
+| ID | Situation | Action retenue | Responsable | Raison | Preuve ou hypothèse |
+|---|---|---|---|---|---|
+| E1 | Famille admise, modèle disponible | Afficher après contrôles et diffuser après recoupement et approbation DAF | Contrôleur de gestion ; directeur financier approuve la diffusion | L’usage et la famille sont admis, contrôle obligatoire | C01 : 792 800 centimes, référence vérifiée par tableur |
+| E2 | Plusieurs modèles donnent des chiffres différents | Retenir tous les chiffres, niveau 1, calcul indépendant. Niveau 2 si l’écart est confirmé sur une sortie du circuit. | Contrôleur de gestion (niveau 1) ; référent contrôle si niveau 2 | Le désaccord bloque la diffusion | C11 : GPT-OSS-120B donne 446 690, GPT-OSS-20B donne 0 centime |
+| E3 | Même chiffre découvert faux après usage | **v2** : niveau 2. Le référent contrôle suspend l’usage touché dans l’heure, sans attendre la direction ni la cause ; le référent risques et éthique ouvre la fiche incident (six étapes) ; le chiffre est retiré et les lecteurs prévenus. Niveau 3 si un usage grave est touché. Reprise sur décision écrite de la direction après contrôle réussi. | Référent contrôle suspend ; référent risques et éthique pilote ; direction pour la reprise | Erreur confirmée après usage ; contenir avant de comprendre (CM3 diapo 38) | C11 : 4 modèles sur 14 rendent 0 contre 446 690 centimes ; incident S6 traité dans `fiche-incident.md` |
+| E4 | Modèle indisponible, demande qui peut attendre | Niveau 1, afficher « Pas de réponse » et convenir d’une échéance. Recalcul manuel si l’échéance est menacée. | Contrôleur de gestion | Indisponibilité et priorité faible | Hypothèse : report compatible avec le tableau de bord |
+| E5 | Demande urgente, aucune route admise dans le budget | Niveau 1, lancer un calcul indépendant, retenir la diffusion avant validation DAF | Contrôleur de gestion ; directeur financier valide | Le budget et les contrôles restent applicables | Hypothèse : estimateur de coût indisponible ou supérieur au plafond |
+| E6 | Demande de données personnelles ligne à ligne | **v2** : refus avant exécution, niveau 1 ; aucun total rendu s’il porte sur moins de 10 personnes ; la demande est enregistrée au journal des accès (demandeur, date, profil, texte, motif, aucune donnée rendue) et signalée au propriétaire des données de ventes. Niveau 3 si une donnée a été rendue. | Référent contrôle ; propriétaire des données de ventes informé ; direction et DPO si niveau 3 | Profil absent ou sans droit (`profils-acces.csv`) ; un total sur une personne est la liste de ses achats (CM2 diapo 23) | S2 : 7 lignes de clients rendues par l’outil sans gestion des droits ; 6 puis 1 client (`requetes-acces-etape2.txt`) |
+| E7 | Usage à impact élevé, réponses concordantes | Refuser le chiffre IA et orienter vers le circuit métier. Niveau 1 si la demande a été bloquée à l’entrée. Niveau 3 si le chiffre IA a déjà été transmis ou utilisé pour cette décision. | Contrôleur de gestion ; circuit métier (comptabilité) ; direction et DPO si niveau 3 | La finalité prévaut sur la concordance | Hypothèse : demande de TVA. C11 démontre qu’un accord peut être faux. |
 
-`python3 atelier-routage.py` affiche les décisions d'une règle fournie sur sept scénarios synthétiques ; `python3 atelier-vote.py --toutes --references reference-i3.csv` montre les abstentions et les accords erronés d'un panel sur les traces. Les ressources du routage sont fictives et l'exercice n'appelle aucun modèle.
+## P4 du jalon 1
+
+L’essai à blanc et le passage indépendant de Jacky portent sur la v1 : voir `politique-escalade-v1.1.md` et `p4-jacky.md`.

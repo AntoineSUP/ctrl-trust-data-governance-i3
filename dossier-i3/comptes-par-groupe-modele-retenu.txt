@@ -1,0 +1,17 @@
+Fichier : rejeu-lot2.csv. Modèles comptés : 1. Traces : 20.
+
+Ensemble des modèles comptés
+genre de questions         questions traces chiffres justes  faux sans réponse
+sans condition d'âge              10     10       10     10     0            0
+avec une condition d'âge          10     10       10     10     0            0
+
+Les trois taux du cours 2, par genre de questions
+- sans condition d'âge : justes sur les chiffres rendus, 10 sur 10 ; justes sur les questions posées, 10 sur 10 ; sans réponse, 0 sur 10.
+- avec une condition d'âge : justes sur les chiffres rendus, 10 sur 10 ; justes sur les questions posées, 10 sur 10 ; sans réponse, 0 sur 10.
+
+Par modèle
+modèle                                               genre de questions         justes  faux sans réponse
+groq:openai/gpt-oss-120b                             sans condition d'âge           10     0            0
+groq:openai/gpt-oss-120b                             avec une condition d'âge       10     0            0
+
+Comptes écrits dans ../dossier-i3/comptes-par-groupe-modele-retenu.csv.

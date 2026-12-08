@@ -1,0 +1,5 @@
+perimetre,genre_de_questions,questions,traces,chiffres_rendus,justes,faux,sans_reponse,dont_resultat_vide,dont_requete_inexecutable,dont_fournisseur_sans_reponse,reference_manquante,justes_sur_chiffres_rendus,justes_sur_questions_posees,sans_reponse_sur_questions_posees
+ensemble des modèles comptés,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+ensemble des modèles comptés,avec une condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+groq:openai/gpt-oss-120b,sans condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10
+groq:openai/gpt-oss-120b,avec une condition d'âge,10,10,10,10,0,0,0,0,0,0,10 sur 10,10 sur 10,0 sur 10

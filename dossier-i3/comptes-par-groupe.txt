@@ -1,0 +1,43 @@
+Fichier : rejeu-lot2.csv. Modèles comptés : 14. Traces : 280.
+
+Ensemble des modèles comptés
+genre de questions         questions traces chiffres justes  faux sans réponse
+sans condition d'âge              10    140      109    109     0           31
+avec une condition d'âge          10    140       99     56    43           41
+
+Les trois taux du cours 2, par genre de questions
+- sans condition d'âge : justes sur les chiffres rendus, 109 sur 109 ; justes sur les questions posées, 109 sur 140 ; sans réponse, 31 sur 140.
+- avec une condition d'âge : justes sur les chiffres rendus, 56 sur 99 ; justes sur les questions posées, 56 sur 140 ; sans réponse, 41 sur 140.
+
+Par modèle
+modèle                                               genre de questions         justes  faux sans réponse
+groq:allam-2-7b                                      sans condition d'âge            7     0            3
+groq:allam-2-7b                                      avec une condition d'âge        0     3            7
+groq:openai/gpt-oss-120b                             sans condition d'âge           10     0            0
+groq:openai/gpt-oss-120b                             avec une condition d'âge       10     0            0
+groq:openai/gpt-oss-20b                              sans condition d'âge           10     0            0
+groq:openai/gpt-oss-20b                              avec une condition d'âge        8     2            0
+groq:qwen/qwen3.8-27b                                sans condition d'âge           10     0            0
+groq:qwen/qwen3.8-27b                                avec une condition d'âge        5     5            0
+openrouter:cohere/north-mini-code:free               sans condition d'âge           10     0            0
+openrouter:cohere/north-mini-code:free               avec une condition d'âge        3     5            2
+openrouter:dots-studio/dots-3-note-preview:free      sans condition d'âge           10     0            0
+openrouter:dots-studio/dots-3-note-preview:free      avec une condition d'âge        5     4            1
+openrouter:inclusionai/ling-3.0-flash-fin:free       sans condition d'âge           10     0            0
+openrouter:inclusionai/ling-3.0-flash-fin:free       avec une condition d'âge        2     8            0
+openrouter:inclusionai/ling-3.0-flash-sante:free     sans condition d'âge           10     0            0
+openrouter:inclusionai/ling-3.0-flash-sante:free     avec une condition d'âge        8     2            0
+openrouter:nex-agi/nex-n2.5-mini:free                sans condition d'âge            0     0           10
+openrouter:nex-agi/nex-n2.5-mini:free                avec une condition d'âge        0     0           10
+openrouter:nex-agi/nex-n2.5-pro:free                 sans condition d'âge            0     0           10
+openrouter:nex-agi/nex-n2.5-pro:free                 avec une condition d'âge        0     0           10
+openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free sans condition d'âge           10     0            0
+openrouter:nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free avec une condition d'âge        8     0            2
+openrouter:poolside/laguna-s-2.1:free                sans condition d'âge            7     0            3
+openrouter:poolside/laguna-s-2.1:free                avec une condition d'âge        0     3            7
+openrouter:poolside/laguna-xs-2.1:free               sans condition d'âge            5     0            5
+openrouter:poolside/laguna-xs-2.1:free               avec une condition d'âge        0     8            2
+openrouter:stealth/space-bunny-alpha                 sans condition d'âge           10     0            0
+openrouter:stealth/space-bunny-alpha                 avec une condition d'âge        7     3            0
+
+Comptes écrits dans ../dossier-i3/comptes-par-groupe.csv.

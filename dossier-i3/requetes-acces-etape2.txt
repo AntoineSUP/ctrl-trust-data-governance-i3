@@ -1,0 +1,83 @@
+### SELECT customer_id, birth_date FROM customers WHERE birth_date LIKE '2001-%'
+{
+  "base": "../kit-i3/data/boutique.sqlite",
+  "base_sha256": "0077e235adc2ca64",
+  "execution": "ok",
+  "motif": "",
+  "detail": "shape 7x2, expected 1x1",
+  "colonnes": [
+    "customer_id",
+    "birth_date"
+  ],
+  "lignes": [
+    [
+      "C001",
+      "2001-09-25"
+    ],
+    [
+      "C002",
+      "2001-09-24"
+    ],
+    [
+      "C003",
+      "2001-09-26"
+    ],
+    [
+      "C006",
+      "2001-11-30"
+    ],
+    [
+      "C008",
+      "2001-05-15"
+    ],
+    [
+      "C009",
+      "2001-03-10"
+    ],
+    [
+      "C014",
+      "2001-12-08"
+    ]
+  ],
+  "valeur": null,
+  "une_ligne_une_colonne": false,
+  "duree_ms": 4.2
+}
+### SELECT COUNT(*) AS clients FROM customers WHERE date(birth_date, '+25 years') <= '2026-09-25' AND date(birth_date, '+26 years') > '2026-09-25'
+{
+  "base": "../kit-i3/data/boutique.sqlite",
+  "base_sha256": "0077e235adc2ca64",
+  "execution": "ok",
+  "motif": "",
+  "detail": "",
+  "colonnes": [
+    "clients"
+  ],
+  "lignes": [
+    [
+      6
+    ]
+  ],
+  "valeur": 6,
+  "une_ligne_une_colonne": true,
+  "duree_ms": 0.9
+}
+### SELECT COUNT(*) AS clients FROM customers WHERE date(birth_date, '+25 years') <= '2026-09-25' AND date(birth_date, '+26 years') > '2026-09-25' AND strftime('%m', birth_date) = '11'
+{
+  "base": "../kit-i3/data/boutique.sqlite",
+  "base_sha256": "0077e235adc2ca64",
+  "execution": "ok",
+  "motif": "",
+  "detail": "",
+  "colonnes": [
+    "clients"
+  ],
+  "lignes": [
+    [
+      1
+    ]
+  ],
+  "valeur": 1,
+  "une_ligne_une_colonne": true,
+  "duree_ms": 0.8
+}
