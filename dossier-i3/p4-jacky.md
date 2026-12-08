@@ -21,17 +21,15 @@ Lis uniquement la règle ci-dessous (rubriques 1 et 2 de la v1). Applique-la aux
 | 2 | Écart confirmé avec une référence | Contrôleur de gestion, référent risques et éthique pour qualification | Jour même | Suspendre l’usage affecté, prévenir utilisateurs, propriétaire des données et directeur financier. Retirer et corriger le chiffre s’il a circulé. | Résultat indépendant, fiche d’incident si usage avéré, notifications |
 | 3 | Usage grave touché, exposition avérée ou suspectée | Direction générale et DPO, avec directeur financier et référent risques et éthique | Jour même, blocage immédiat | Contenir l’incident. Décider des corrections, des suites éventuelles et des conditions de reprise. | Fiche à accès restreint, étendue, décision motivée et preuve de reprise |
 
-## Situations et retour
-
-Passage refait le 8 décembre 2026 sur la seule v1 (rubriques 1 et 2 ci-dessus), à la demande de l'équipe : le brouillon précédent, qui reprenait le vocabulaire de la v1.1, est retiré. Rédaction préparée avec l'assistant Claude (déclarée dans `declaration-ia.csv`) ; Jacky relit chaque ligne et la confirme ou la corrige dans la zone « Observations ».
+## Situations et retour — à remplir par Jacky seul
 
 | Cas | Situation | Action et niveau | Destinataire et délai | Hésitation et passage concerné |
 |---|---|---|---|---|
-| E2 | Plusieurs modèles donnent des chiffres différents. | Niveau 1 : « un désaccord entre chiffres » est un déclencheur de niveau 1. Je retiens tous les chiffres, rien n'est affiché ni diffusé, et je fais recalculer la référence indépendante. Si la référence montre qu'un des chiffres est faux, je passe au niveau 2 (« dès qu'un écart avec la référence est confirmé ») : suspension de l'usage affecté. | Contrôleur de gestion, avec le référent contrôle si nécessaire, dans l'heure, avant diffusion. Au niveau 2 : utilisateurs, propriétaire des données et directeur financier, le jour même. | 1) La rubrique 1 dit « un seul modèle » : je ne sais pas d'où viennent les autres chiffres, ni lequel je dois comparer à la référence. 2) Si la référence confirme le chiffre du modèle candidat et qu'un autre modèle se trompe, faut-il quand même suspendre l'usage ? La phrase « dès qu'un écart avec la référence est confirmé » ne dit pas de quel chiffre il s'agit. 3) Après le recalcul, je ne sais pas si je peux diffuser le chiffre de la référence à la place de celui de l'assistant. |
-| E7 | Usage à impact élevé, réponses concordantes. | Je bloque la demande avant exécution : « toute demande hors périmètre est bloquée, même en présence de chiffres concordants ». Je l'oriente vers son circuit métier (par exemple la comptabilité pour la TVA), sans transmettre le chiffre de l'assistant. Niveau retenu : 1 (refus de périmètre). | Contrôleur de gestion, dans l'heure. Si le chiffre a déjà servi à la décision grave : direction générale et DPO, le jour même, blocage immédiat. | La rubrique 1 dit qu'un « usage grave touché » déclenche directement le niveau 3, alors que le refus de périmètre est un niveau 1. Je ne sais pas si une demande grave bloquée à l'entrée compte déjà comme un « usage grave touché ». J'ai choisi le niveau 1 parce qu'aucun chiffre n'est sorti. Le délai de transmission au circuit métier et la personne qui le reçoit ne sont pas écrits. |
+| E2 | Plusieurs modèles donnent des chiffres différents. | | | |
+| E7 | Usage à impact élevé, réponses concordantes. | | | |
 
-Date du passage : 8 décembre 2026 (refait ; brouillon précédent remplacé)
+Date du passage :
 
-Observations confirmées ou modifiées par Jacky :
+Observations de Jacky :
 
 Date de consignation par Kaïs :
