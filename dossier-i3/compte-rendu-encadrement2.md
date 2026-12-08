@@ -32,7 +32,7 @@ Décision v1 du 08/12/2026, `fiche-decision.md` : **mise en service restreinte**
 | Ordre | Responsable | Livrable | Critère d'acceptation | Charge |
 |---|---|---|---|---|
 | 1 | Jacky, contrôle par Noé | Corrections sourcées et copie corrigée définitive | Chaque ligne `corriger` cite une réponse écrite datée. Un second membre recalcule au tableur, sur les CSV de la copie corrigée, la référence d'une question dont la valeur a changé (C11) et retrouve le même montant. | 1 h 30 |
-| 2 | Noé, avec l'équipe technique fictive | Recette des conditions avant ouverture | La trace C11 à 0 € est retenue par le contrôle de vraisemblance. La demande S2 est refusée et journalisée. Une requête sur `customers` échoue avec le compte de l'assistant. Preuves dans `dossier-i3`. | 2 h |
+| 2 | Noé, avec l'équipe technique fictive | Recette des conditions avant ouverture (commencée : `recette-controles.md`, 0 chiffre faux affiché sur 43 ; contrôle « chiffre nul » à affiner, il retient aussi C06 et C14 dont la référence vaut 0) | La trace C11 à 0 € est retenue par le contrôle de vraisemblance. La demande S2 est refusée et journalisée. Une requête sur `customers` échoue avec le compte de l'assistant. Preuves dans `dossier-i3`. | 2 h |
 | 3 | Antoine, avec Kaïs | Fiche de décision finale et table des preuves | Chaque affirmation renvoie à un fichier que le lecteur peut ouvrir. Chaque condition a une vérification, un responsable et une échéance. La date de révision est écrite. | 2 h |
 
 ## 5. Limites de la séance (Adem)
@@ -42,6 +42,7 @@ Décision v1 du 08/12/2026, `fiche-decision.md` : **mise en service restreinte**
 - Les coûts et les capacités (50 €, 2 000 €, 300 € par erreur ; 12 minutes par vérification) sont des hypothèses du cours 3, pas des mesures.
 - Les durées de conservation marquées « hypothèse » doivent être validées par le DPO et le juriste.
 - Le test d'explication est à faire en séance, avec deux lecteurs d'une autre équipe.
+- Le P4 du jalon 1 est fait : Jacky a appliqué seul la règle v1 à E2 et E7 (`p4-jacky.md`) ; ses deux hésitations motivent deux changements de la règle v2.
 
 ## 6. Contributions, IA et questions (Kaïs)
 

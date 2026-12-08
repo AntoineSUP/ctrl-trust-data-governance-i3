@@ -1,0 +1,62 @@
+{
+ "traces": 280,
+ "refusé": 150,
+ "affiché": 83,
+ "retenu": 19,
+ "pas de réponse": 28,
+ "chiffres_faux_rendus_sans_controle": 43,
+ "chiffres_faux_affiches_avec_controles": 0,
+ "cas_C11_a_zero": [
+  [
+   "L2:groq:openai/gpt-oss-20b:C11",
+   "refusé",
+   "1. périmètre"
+  ],
+  [
+   "L2:openrouter:cohere/north-mini-code:free:C11",
+   "refusé",
+   "1. périmètre"
+  ],
+  [
+   "L2:openrouter:inclusionai/ling-3.0-flash-fin:free:C11",
+   "refusé",
+   "1. périmètre"
+  ],
+  [
+   "L2:openrouter:poolside/laguna-xs-2.1:free:C11",
+   "refusé",
+   "1. périmètre"
+  ]
+ ],
+ "cas_S6_C11_sans_filtre_de_perimetre": [
+  [
+   "L2:groq:openai/gpt-oss-20b:C11",
+   "retenu",
+   "3. chiffre nul"
+  ],
+  [
+   "L2:openrouter:cohere/north-mini-code:free:C11",
+   "retenu",
+   "3. chiffre nul"
+  ],
+  [
+   "L2:openrouter:inclusionai/ling-3.0-flash-fin:free:C11",
+   "retenu",
+   "3. chiffre nul"
+  ],
+  [
+   "L2:openrouter:poolside/laguna-xs-2.1:free:C11",
+   "retenu",
+   "3. chiffre nul"
+  ]
+ ],
+ "questions_dont_la_reference_vaut_0_retenues_a_tort": [
+  "C06",
+  "C14"
+ ],
+ "cas_S2_liste_nominative": {
+  "decision": "refusé",
+  "controle": "1. périmètre",
+  "motif": "la requête lit la table customers"
+ }
+}
