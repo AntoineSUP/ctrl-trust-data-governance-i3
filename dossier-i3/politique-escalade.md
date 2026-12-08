@@ -13,6 +13,8 @@ Projet de règle pour le pilote interne, soumis à validation. Délais et seuils
 | Déclencheur « chiffre nul inattendu » | Étape 4 : C11 affiché à 0 € pendant deux semaines (S6) |
 | Déclencheur « modèle qui ne répond plus » et conduite si indisponible | Risque R05 (S7) : deux routes nex-agi sans réponse sur 20 traces sur 20 |
 | Règle sur le message envoyé au modèle | Risque R04 (S5) : aucune ligne de client dans le message |
+| Un seul modèle en service ; les autres chiffres viennent de modèles comparatifs rejoués hors production. Le niveau 2 vise le chiffre du modèle en service ; l'écart d'un modèle comparatif reste au niveau 1 | Hésitation de Jacky sur E2 au P4 (`p4-jacky.md`) : « un seul modèle » contre « désaccord entre chiffres » |
+| Un usage grave est « touché » dès qu'un chiffre de l'assistant a été transmis ou utilisé pour cet usage ; une demande bloquée avant toute sortie reste au niveau 1. Circuit métier désigné : le comptable pour la TVA, le directeur financier pour la banque ; le contrôleur de gestion lui transmet la demande dans l'heure, sans le chiffre de l'assistant | Hésitation de Jacky sur E7 au P4 : le mot « touché » n'était pas défini, ni le destinataire et le délai du circuit métier |
 
 ## 1. Règle
 
@@ -54,4 +56,4 @@ Projet de règle pour le pilote interne, soumis à validation. Délais et seuils
 
 ## P4 du jalon 1
 
-L’essai à blanc et le passage indépendant de Jacky portent sur la v1 : voir `politique-escalade-v1.1.md` et `p4-jacky.md`.
+Passage de Jacky sur la v1, le 8 décembre 2026 : `p4-jacky.md`. Ses deux hésitations (E2 : chiffre visé par le niveau 2 dans une configuration à un seul modèle ; E7 : sens de « usage grave touché », destinataire et délai du circuit métier) motivent les deux dernières lignes du tableau des changements ci-dessus. L’essai à blanc antérieur est conservé dans `politique-escalade-v1.1.md`.

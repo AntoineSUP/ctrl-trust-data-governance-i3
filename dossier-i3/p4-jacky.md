@@ -25,11 +25,15 @@ Lis uniquement la règle ci-dessous (rubriques 1 et 2 de la v1). Applique-la aux
 
 | Cas | Situation | Action et niveau | Destinataire et délai | Hésitation et passage concerné |
 |---|---|---|---|---|
-| E2 | Plusieurs modèles donnent des chiffres différents. | | | |
-| E7 | Usage à impact élevé, réponses concordantes. | | | |
+| E2 | Plusieurs modèles donnent des chiffres différents. | Niveau 1 : retenir tous les chiffres, ne rien diffuser et recalculer la référence indépendante. Vérifier les contrôles avant affichage ; soumettre le résultat contrôlé au directeur financier. Passer au niveau 2 si un écart avec la référence est confirmé. | Contrôleur de gestion, avec référent contrôle si nécessaire : dans l’heure et avant diffusion. Si niveau 2 confirmé : référent risques et éthique, utilisateurs, propriétaire des données et directeur financier le jour même. | « Configuration de réponse : un seul modèle » alors que E2 parle de plusieurs modèles : la règle n’explique pas comment cette situation apparaît dans cette configuration. « Passer au niveau 2 dès qu’un écart avec la référence est confirmé » ne précise pas si l’écart d’un modèle non retenu suffit ni quel usage suspendre lorsque la référence rejoint un des chiffres. |
+| E7 | Usage à impact élevé, réponses concordantes. | Bloquer immédiatement l’usage hors périmètre et ne pas transmettre le chiffre IA, même concordant. Orienter la TVA vers le circuit comptable avec recalcul indépendant. Niveau 3 si cet usage grave a effectivement été touché ou si une exposition est suspectée ; niveau 1 si la demande a simplement été refusée avant tout usage. | Pour le niveau 3 : direction générale et DPO, avec directeur financier et référent risques et éthique, le jour même avec blocage immédiat. Pour une simple demande refusée au niveau 1 : contrôleur de gestion dans l’heure, avant toute diffusion ; circuit métier comptable pour le recalcul. | « Un refus de périmètre [déclenche] le niveau 1 » et « Un usage grave touché [...] déclenche directement le niveau 3 » : E7 ne dit pas si le chiffre concordant a déjà servi à la TVA ou s’il s’agit seulement d’une demande. La règle ne définit pas « touché » ni le destinataire et le délai précis de transmission au circuit métier. |
 
-Date du passage :
+Date du passage : 2026-12-08
 
 Observations de Jacky :
+
+- E2 met en tension la configuration « un seul modèle » et le déclencheur « désaccord entre chiffres ». Il faut préciser si la règle couvre aussi un panel ou seulement un contrôle externe, et si un écart d’un modèle non retenu déclenche le niveau 2.
+- E7 montre qu’un accord entre modèles ne lève jamais le refus de périmètre. Il faut définir à partir de quel fait un usage grave est « touché » pour distinguer le niveau 1 du niveau 3, puis désigner explicitement le circuit métier et son délai.
+- Ces observations sont tirées uniquement de la règle et des deux situations fournies. Aucune validation par Jacky ou par l’équipe n’est attestée ici.
 
 Date de consignation par Kaïs :
