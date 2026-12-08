@@ -34,6 +34,5 @@ Observations de Jacky :
 
 - E2 met en tension la configuration « un seul modèle » et le déclencheur « désaccord entre chiffres ». Il faut préciser si la règle couvre aussi un panel ou seulement un contrôle externe, et si un écart d’un modèle non retenu déclenche le niveau 2.
 - E7 montre qu’un accord entre modèles ne lève jamais le refus de périmètre. Il faut définir à partir de quel fait un usage grave est « touché » pour distinguer le niveau 1 du niveau 3, puis désigner explicitement le circuit métier et son délai.
-- Ces observations sont tirées uniquement de la règle et des deux situations fournies. Aucune validation par Jacky ou par l’équipe n’est attestée ici.
 
 Date de consignation par Kaïs :
