@@ -2,7 +2,7 @@
 
 Supports réalisés avec assistance IA (Claude et Codex).
 
-**Équipe :** Ctrl+Trust, BDML2-E1 (Antoine, Jacky, Noé, Adem, Kaïs)
+**Équipe :** Ctrl+Trust, BDML2 (Antoine, Jacky, Noé, Adem, Kaïs)
 **Version :** v2 (rubriques 3 et 5 ajoutées à l'encadrement 2)
 **Date :** 2026-12-08 (v1 : 2026-11-25)
 **Rédigé par :** Antoine (responsable de gouvernance)

@@ -2,7 +2,7 @@
 
 Supports réalisés avec assistance IA (Claude et Codex).
 
-Équipe : BDML2-E1 Ctrl+Trust
+Équipe : Ctrl+Trust
 Version : v1, décision intermédiaire de l'encadrement 2 (jalon 2)
 Date : 2026-12-08
 Instance de décision (fictive) : direction générale de la boutique, sur proposition de l'équipe de gouvernance

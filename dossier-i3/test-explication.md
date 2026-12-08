@@ -2,7 +2,7 @@
 
 Supports réalisés avec assistance IA (Claude et Codex).
 
-Équipe : BDML2-E1 Ctrl+Trust
+Équipe : Ctrl+Trust
 Version : v1 (rubriques 1 et 2 préparées ; rubriques 3 à 5 à remplir pendant le test)
 Date : 2026-12-08
 Rédigé par : Kaïs (porte-parole de la décision) — brouillon préparé avec l'assistant Claude, à relire et assumer par Kaïs avant le test

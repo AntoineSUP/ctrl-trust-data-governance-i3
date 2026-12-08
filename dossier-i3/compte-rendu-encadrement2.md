@@ -1,6 +1,6 @@
 # Compte rendu de l'encadrement 2
 
-**Équipe** BDML2-E1 Ctrl+Trust · **Version** v1 provisoire · **Date** 8 décembre 2026
+**Équipe** Ctrl+Trust · **Version** v1 provisoire · **Date** 8 décembre 2026
 Séance BDML2 du 8 décembre 2026 (13 h 55 - 16 h 50). Rédaction préparée avec l'assistant Claude ; chaque point est relu et assumé par le membre indiqué avant d'être montré à l'enseignant.
 
 ## 1. Décision intermédiaire, usage par usage (Antoine)
@@ -55,4 +55,3 @@ Décision v1 du 08/12/2026, `fiche-decision.md` : **mise en service restreinte**
 - **Questions à l'enseignant** :
   - Le total minimal de 10 personnes est-il un ordre de grandeur acceptable ?
   - Faut-il recalculer et faire contrôler les 20 références sur la copie corrigée pour le jalon 3, ou seulement celles qui changent ?
-  - Le numéro BDML2-E1 doit-il remplacer « Ctrl+Trust » dans `equipe.csv`, déjà déposé sur Moodle ?

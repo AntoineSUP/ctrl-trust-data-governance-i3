@@ -1,6 +1,6 @@
 # Étape 1 : interprétation du rapport avant/après
 
-**Équipe** Ctrl+Trust (BDML2-E1) · **Version** v1 provisoire · **Date** 8 décembre 2026
+**Équipe** Ctrl+Trust (BDML2) · **Version** v1 provisoire · **Date** 8 décembre 2026
 Rédigé avec l'assistant Claude pour Kaïs (porte-parole), **à relire par Noé** (référent contrôle). Décisions proposées par Jacky (référent données). Données inventées, montants hors taxes.
 
 Fichiers sources : `regles-qualite.csv`, `resultats-qualite.csv` (base et seconde extraction), `corrections.csv`, `copie-corrigee/rapport-avant-apres.md`, `copie-corrigee/quarantaine.csv`, `resultats-qualite-copie.csv`, `bilan-variante.txt`, `bilan-copie.txt`, `sortie-corriger-copie.txt`.

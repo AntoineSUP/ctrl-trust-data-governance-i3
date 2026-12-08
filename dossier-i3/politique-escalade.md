@@ -1,6 +1,6 @@
 # Politique de contrôle et d’escalade
 
-**Équipe** BDML2-E1 Ctrl+Trust · **Version** v2 · **Date** 8 décembre 2026 (encadrement 2)  
+**Équipe** Ctrl+Trust · **Version** v2 · **Date** 8 décembre 2026 (encadrement 2)  
 Projet de règle pour le pilote interne, soumis à validation. Délais et seuils proposés. Versions précédentes conservées : `politique-escalade-v1.md`, `politique-escalade-v1.1.md`. Rédaction v2 : Antoine (responsable de gouvernance), brouillon préparé avec l'assistant Claude et relu par l'équipe.
 
 ## Changements de la v2 et leur motif

@@ -3,7 +3,7 @@
 Supports réalisés avec assistance IA (Claude et Codex).
 
 Numéro : INC-2026-01 (situation S6 du kit, fictive)
-Équipe : BDML2-E1 Ctrl+Trust
+Équipe : Ctrl+Trust
 Version : v1
 Date de rédaction : 2026-12-08
 Pilote de l'incident : Adem (référent risques et éthique). Brouillon préparé avec l'assistant Claude, relu et assumé par Adem ; traces vérifiées par Noé, étendue par Jacky, communication par Kaïs.
